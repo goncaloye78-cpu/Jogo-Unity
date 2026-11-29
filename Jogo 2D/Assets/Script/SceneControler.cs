@@ -28,15 +28,28 @@ public class SceneControler : MonoBehaviour
         // Guarda o ponto onde o jogador deve aparecer
         SceneTransitionData.spawnID = spawnPointDestino;
 
-        // Carrega a nova cena
+        SceneTransitionData.proximaCena = nomeDaProximaCena;
+
+        SceneManager.LoadScene("Loading");
+
+        /*jaTransicionou = true;
+
+        // Guarda o ponto onde o jogador deve aparecer
+        SceneTransitionData.spawnID = spawnPointDestino;
+
+        // Carrega a nova cena        
         SceneManager.LoadScene(nomeDaProximaCena);
+        */
     }
 }
 
 public static class SceneTransitionData
-{
-    public static string spawnID;
-}
+    {
+        public static string spawnID;
+        public static string proximaCena;
+
+    //public static string spawnID;
+    }
 
 
 /*
