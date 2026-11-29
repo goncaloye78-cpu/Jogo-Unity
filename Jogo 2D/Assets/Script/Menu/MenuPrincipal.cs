@@ -95,11 +95,36 @@ public class MenuPrincipal : MonoBehaviour
     public float fadeDuration = 1.5f;
 
     void Start()
-    {      
-        if (mainMenuGroup != null)
+    {   
+        /*
+            if (mainMenuGroup != null)
+            {
+                StartCoroutine(FadeIn(mainMenuGroup));
+            }        
+
+            StartCoroutine(SelecionarBotaoInicial());
+        */
+
+        /*
+            Time.timeScale = 1f;
+
+            PlayerPersistence.DestroyPlayer();
+
+            if (mainMenuGroup != null)
+                StartCoroutine(FadeIn(mainMenuGroup));
+
+            StartCoroutine(SelecionarBotaoInicial());
+        */
+
+        Time.timeScale = 1f;
+
+        if (UnityEngine.SceneManagement.SceneManager.GetActiveScene().name == "Menu")
         {
-            StartCoroutine(FadeIn(mainMenuGroup));
+            PlayerPersistence.DestroyPlayer();
         }
+
+        if (mainMenuGroup != null)
+            StartCoroutine(FadeIn(mainMenuGroup));
 
         StartCoroutine(SelecionarBotaoInicial());
     }
@@ -113,7 +138,7 @@ public class MenuPrincipal : MonoBehaviour
     }
 
     public void Jogar()
-    {
+    {       
         SceneManager.LoadScene("GameScene");
     }
 
@@ -179,8 +204,11 @@ public class MenuPrincipal : MonoBehaviour
 
     [SerializeField] private string menuSceneName;
 
+    
     public void VoltarAoMenu()
     {
-        SceneManager.LoadScene(menuSceneName);
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(menuSceneName); 
     }
+    
 }

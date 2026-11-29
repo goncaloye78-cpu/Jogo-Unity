@@ -85,4 +85,12 @@ public class PlayerPersistence : MonoBehaviour
             instance = null;
         }
     }
+
+    public static void DestroyPlayer()
+    {
+        if (instance != null)
+        {
+            Destroy(instance.gameObject);
+        }
+    }
 }

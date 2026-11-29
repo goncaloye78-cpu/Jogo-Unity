@@ -182,14 +182,15 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -15.910899, y: -3.8131824}
+    - - {x: -9.078166, y: -3.9570289}
       - {x: -21.745329, y: -3.8193874}
-      - {x: -26.763245, y: -3.8067486}
-      - {x: -47.118874, y: -3.7863846}
-      - {x: -47.13479, y: -28.78668}
-      - {x: -8.810816, y: -28.818151}
-      - {x: -9.154639, y: -5.278121}
-      - {x: -9.031137, y: -3.7836237}
+      - {x: -47.032795, y: -3.8067486}
+      - {x: -47.29341, y: -16.691875}
+      - {x: -61.083496, y: -16.81309}
+      - {x: -61.04731, y: -28.890894}
+      - {x: 12.982008, y: -28.818151}
+      - {x: 12.782033, y: -10.025072}
+      - {x: -9.031137, y: -9.897121}
   m_UseDelaunayMesh: 1
 --- !u!4 &22472835
 Transform:
@@ -576,8 +577,12 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1766241752085640618, guid: 61ceb629ed4f003499d256dcdb6920d5, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.6529954
+      objectReference: {fileID: 0}
+    - target: {fileID: 1766241752085640618, guid: 61ceb629ed4f003499d256dcdb6920d5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 22.74
+      value: 20.76
       objectReference: {fileID: 0}
     - target: {fileID: 1766241752085640618, guid: 61ceb629ed4f003499d256dcdb6920d5, type: 3}
       propertyPath: m_LocalPosition.y
@@ -641,12 +646,20 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1766241752085640618, guid: 61ceb629ed4f003499d256dcdb6920d5, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 3.9905276
+      objectReference: {fileID: 0}
+    - target: {fileID: 1766241752085640618, guid: 61ceb629ed4f003499d256dcdb6920d5, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.579088
+      objectReference: {fileID: 0}
+    - target: {fileID: 1766241752085640618, guid: 61ceb629ed4f003499d256dcdb6920d5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -45.78
+      value: -45.99
       objectReference: {fileID: 0}
     - target: {fileID: 1766241752085640618, guid: 61ceb629ed4f003499d256dcdb6920d5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -34.671734
+      value: -36.16
       objectReference: {fileID: 0}
     - target: {fileID: 1766241752085640618, guid: 61ceb629ed4f003499d256dcdb6920d5, type: 3}
       propertyPath: m_LocalPosition.z
